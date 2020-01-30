@@ -24,13 +24,13 @@ Defects found :
 * Expected result: 422 returned: Impossible to create non-valid triangle.
 * Actual result: 200 returned: triangle created successfully. Side values are 3;4;5 correspondingly.
 * Related Autotest: negativeSidesLengthsDoNotCauseException.
-5) Possible to create triangle with all sides having 0 length. (Could be acceptable behavior).
+5) Possible to create triangle with all sides having 0 length. Same situation as specified above , might not be a bug but expected behavior.
 * Precondition: no triangles created prior to the execution.
 * Steps to reproduce: Create triangle with sides 0;0;0.
 * Expected result: 422 returned: Impossible to create non-valid triangle.
 * Actual result: 200 returned: triangle created successfully.
 * Related Autotest: allSidesZero.
-6) Possible to input 4 sides, 4th side ignored. (Could be acceptable behavior).
+6) Possible to input 4 sides, 4th side ignored. Same situation as specified above , might not be a bug but expected behavior.
 * Precondition: no triangles created prior to the execution.
 * Steps to reproduce: Create triangle with sides 3;4;5;4.
 * Expected result: 422 returned: Impossible to create non-valid triangle.
