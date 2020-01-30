@@ -5,3 +5,4 @@ Defects found (short list, detailed):
 3) Possible to input negative values as sides, same situation as in 2) , might not be a bug but expected behavior.
 4) Possible to create triangle with all sides having 0 length. (Could be acceptable behavior)
 5) Possible to input 4 sides, 4th side ignored. (Could be acceptable behavior)
+6) Area of a triangle with 2x Float.MAX_VALUE sides and third side as 1 is equal to 0
